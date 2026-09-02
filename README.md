@@ -127,8 +127,8 @@ Con el botón **Fork** de arriba. Sobre un clon directo no tienes permiso de esc
 vas a crear una rama y commitear.
 
 ```bash
-git clone git@github.com:<tu-usuario>/blog-legacy-ai4devs.git
-cd blog-legacy-ai4devs
+git clone git@github.com:<tu-usuario>/blog-legacy-ai4devs-202610-ro.git
+cd blog-legacy-ai4devs-202610-ro
 git checkout s6/start
 ```
 
